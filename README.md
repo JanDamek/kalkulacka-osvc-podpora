@@ -1,6 +1,6 @@
-# Kalkulačka OSVČ – podpora
+# Evidence podnikatele – podpora
 
-Veřejné místo pro hlášení chyb a nápadů k aplikaci Kalkulačka OSVČ od Mazlušek s.r.o.
+Veřejné místo pro hlášení chyb a nápadů k aplikaci Evidence podnikatele od Mazlušek s.r.o.
 
 - Nové hlášení založíte v záložce Issues (potřebujete bezplatný účet GitHub).
 - Hlasovat pro nápady můžete reakcí 👍.
